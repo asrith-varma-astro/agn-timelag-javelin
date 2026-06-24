@@ -1,0 +1,25 @@
+# Data files
+data/*.dat
+data/*.txt
+data/*.fits
+
+# MCMC chain outputs
+*.dat
+!data/README.md
+!results/hpd_summary.md
+
+# Python
+__pycache__/
+*.py[cod]
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv
+venv/
+
+# OS
+.DS_Store
